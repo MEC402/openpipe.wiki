@@ -20,6 +20,33 @@ The table below has the following content:
 
 | Name | Source | format | description |
 | --- | --- | --- | --- |
+| openpipe_canonical_source |
+| openpipe_canonical_sourceid |
+| openpipe_canonical_id |
+| openpipe_canonical_artist |
+| openpipe_canonical_title |
+| openpipe_canonical_date |
+| openpipe_canonical_medium |
+| openpipe_canonical_physicalDimensions |
+| openpipe_canonical_fullImage |
+| openpipe_canonical_fullImageDimensions |
+| openpipe_canonical_largeImageDimensions |
+| openpipe_canonical_largeImage |
+| openpipe_canonical_smallImage |
+| openpipe_canonical_smallImageDimensions |
+| openpipe_canonical_style |
+| openpipe_canonical_period |
+| openpipe_canonical_culture |
+| openpipe_canonical_country |
+| openpipe_canonical_subject |
+| openpipe_canonical_biography |
+| openpipe_canonical_longitude |
+| openpipe_canonical_latitude |
+| openpipe_canonical_nation |
+| openpipe_canonical_city |
+| openpipe_canonical_displaydate |
+
+
 
 
 ## Cleveland Canonical Tags
