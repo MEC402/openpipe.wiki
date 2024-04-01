@@ -19,7 +19,7 @@ The table below has the following content:
 
 
 | Name | Source | format | description |
-| ___ | ___ | ___ | ___ |
+| --- | --- | --- | --- |
 
 
 ## Cleveland Canonical Tags
